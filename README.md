@@ -1,48 +1,32 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111C44,100:00D9FF&height=200&section=header&text=GUSTAVO%20OLIVEIRA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20in%20Progress&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111C44,100:00D9FF&height=200&section=header&text=GUSTAVO%20OLIVEIRA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Estudante%20de%20Desenvolvimento%20Web&descAlignY=58&descSize=18" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+mundo!+%F0%9F%91%8B;Bem-vindo(a)+ao+meu+GitHub" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/gustavoosouza">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 
-<img src="https://img.shields.io/badge/Status-Developer%20in%20Progress-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9FF"/>
+<img src="https://img.shields.io/badge/Em%20aprendizado-desenvolvimento%20web-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9FF"/>
 
 </div>
 
 ---
 
-## 👨🏻‍💻 WHO AM I?
+## 👨🏻‍💻 Sobre mim
 
-```python
-class Gustavo:
-    name = "Gustavo Oliveira"
-    username = "gustavoosouza"
-    role = "Developer in Progress"
-    focus = "Web Development"
+Olá! Sou Gustavo Oliveira e estou aprendendo desenvolvimento web. Gosto de explorar tecnologias, praticar programação e transformar ideias em projetos.
 
-    interests = [
-        "Technology",
-        "Programming",
-        "Web Development",
-        "Continuous Learning"
-    ]
-
-print("Turning ideas into code!")
-```
-
-Sou apaixonado por tecnologia e programação, sempre buscando aprender, explorar novas ferramentas e desenvolver projetos que transformem ideias em realidade.
+Atualmente, estudo **HTML, CSS e JavaScript**, além de praticar lógica de programação com **Python**. Estou sempre buscando aprender algo novo e melhorar meus projetos.
 
 ---
 
-## ⚡ TECHNOLOGIES & TOOLS
+## ⚡ Tecnologias e ferramentas
 
 <div align="center">
 
@@ -52,30 +36,33 @@ Sou apaixonado por tecnologia e programação, sempre buscando aprender, explora
 
 ---
 
-## 💻 WHAT I DO
+## 💻 O que estou aprendendo
 
-- 🌐 Desenvolvimento de páginas e interfaces web.
-- 🎨 Estruturação e estilização de interfaces.
-- ⚙️ Programação e lógica com JavaScript e Python.
-- 🔧 Versionamento de projetos com Git e GitHub.
-- 📚 Aprendizado contínuo em tecnologia.
+- 🌐 Criar páginas e interfaces para a web.
+- 🎨 Trabalhar com estrutura e estilos usando HTML e CSS.
+- ⚙️ Desenvolver interações com JavaScript.
+- 🐍 Praticar lógica de programação com Python.
+- 🔧 Usar Git e GitHub para versionar meus projetos.
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 🚀 Projetos
+
+- **[Meu Portfólio](https://github.com/gustavoosouza/projeto-portfolio)** — projeto acadêmico para apresentar meu trabalho, desenvolvido com HTML, CSS e JavaScript. [Acesse o site](https://gustavoosouza.github.io/projeto-portfolio/).
+- **[Guia Marvel](https://github.com/gustavoosouza/projeto-marvel)** — site de prática sobre o universo Marvel, com páginas sobre fases do MCU, filmes, séries, lançamentos e cronologia. Desenvolvido com HTML, CSS e JavaScript. [Acesse o site](https://gustavoosouza.github.io/projeto-marvel/).
+
+---
+
+## 🌐 Entre em contato
 
 <div align="center">
 
-<a href="https://github.com/gustavoosouza">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
-
 <a href="https://www.linkedin.com/in/gustavoosouzaa/">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/>
 </a>
 
 <a href="mailto:osouzagustavo@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/>
+  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/>
 </a>
 
 <br/><br/>
@@ -88,9 +75,9 @@ Sou apaixonado por tecnologia e programação, sempre buscando aprender, explora
 
 <div align="center">
 
-### 「 Code. Create. Evolve. 」
+### 「 Código. Criação. Evolução. 」
 
-*Turning ideas into reality, one line at a time.*
+*Aprendendo e construindo, uma linha de código por vez.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:111C44,100:050816&height=120&section=footer"/>
 
